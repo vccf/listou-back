@@ -1,0 +1,11 @@
+{
+  "devDependencies": {
+    "@swc/core": "^1.16.30",
+    "@vitest/coverage-v8": "^5.1.2",
+    "unplugin-swc": "^2.0.0",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "node": "^27.0.0-alpha.0.3.0"
+  }
+}
