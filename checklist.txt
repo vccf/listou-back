@@ -1,0 +1,13 @@
+# 1. Compila?
+npx tsc --noEmit
+
+# 2. CLI enxerga as entidades?
+npm run typeorm -- schema:log -d src/database/data-source.ts
+
+# 3. Migra do zero
+npm run migration:run
+
+# 4. Seed idempotente
+npm run seed && npm run seed
+psql -d todo_app -c "SELECT code FROM todo_status ORDER BY id;"
+# PENDING, IN_PROGRESS, DONE  (3 linhas, sem duplicar)
